@@ -1,0 +1,27 @@
+﻿# TRAE 本地配置
+.trae/
+
+# 数据库备份
+backups/
+
+# 前端依赖及构建产物
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# 后端构建产物
+backend/target/
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 环境变量和敏感配置
+.env
+.env.*
+!.env.example
+
+# 日志和临时文件
+*.log
+.DS_Store
+Thumbs.db

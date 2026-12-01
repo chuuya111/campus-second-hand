@@ -1,0 +1,29 @@
+
+# Java / Maven
+**/target/
+*.class
+*.log
+
+# Vue / Node.js
+**/node_modules/
+**/dist/
+
+# IDE
+.idea/
+*.iml
+
+# 本地环境文件
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# 本地上传的图片
+uploads/
+
+# 操作系统临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+*.exe
